@@ -16,7 +16,12 @@ mixcr align -f \
     alignments.vdjca
 ```
 
-- `--tag-pattern-name izraelson_et_al_2018` specifies a pattern name from a built-in collection to match and parse molecular identifiers from the data
+- `--tag-pattern-name izraelson_et_al_2018` specifies a pattern name from a built-in collection to match and parse molecular identifiers from the data. One can specify arbitrary pattern with `--tag-pattern` option using a regexp-like language. For example `izraelson_et_al_2018` is a shortcut for 
+```
+--tag-pattern "^(R1F:N{:5}(SMPL2:N{5})gtcacatttctcagatcct(R1:*)) \ ^(R2F:N{:5}(SMPL1:N{5}aag)cagtggtatcaacgcagagt(UMI:N{14})tctt(R2:*)) | ^(R2F:N{:5}(SMPL1:N{5})cagtggtatcaacgcagagt(UMI:N{14})tctt(R2:*))"
+```
+
+
 - other options are standard, given the sequence architecture
 
 ## Correction of barcode sequences
