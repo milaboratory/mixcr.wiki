@@ -5,7 +5,7 @@ This guide shows an example application of MiXCR to raw 10X single-cell data. It
 ```
 mixcr align \
     --tag-pattern '^(CELL:N{16})(UMI:N{10})\^(R2:*)' \
-    -p kaligner2 -s hs \
+    -p rna-seq -s hs \
     -OvParameters.geneFeatureToAlign=VTranscript \
     -OvParameters.parameters.floatingLeftBound=false \
     -OjParameters.parameters.floatingRightBound=false \
