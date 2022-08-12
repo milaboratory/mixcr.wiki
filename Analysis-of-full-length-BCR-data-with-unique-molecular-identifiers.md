@@ -6,7 +6,7 @@ This guide shows an example application of MiXCR to data with molecular barcodes
 mixcr align -f \
     --tag-pattern-name izraelson_et_al_2018 \
     -p kaligner2 -s hs \
-    -OvParameters.geneFeatureToAlign=VTranscript \
+    -OvParameters.geneFeatureToAlign=VTranscriptWithP \
     -OvParameters.parameters.floatingLeftBound=false \
     -OjParameters.parameters.floatingRightBound=false \
     -OcParameters.parameters.floatingRightBound=false \
